@@ -5,7 +5,7 @@
 
 [Help App Live]()
 
-* Feature list
+* [Feature list](Feature-list)
 * Schema
 * Sample State
 * Frontend Routes
