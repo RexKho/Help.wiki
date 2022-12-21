@@ -14,4 +14,8 @@
 
 ### review
 * **'POST /api/review/' ** - create a new review
-* **'DELETE /api/review/' ** - Delete a review
+* **'DELETE /api/review/:review_id' ** - delete a review
+* **'PATCH /api/review/:review_id' ** - edit a review
+* **'POST /api/review/funny' ** - "funny" a review
+* **'POST /api/review/usefull' ** - "usefull" a review
+* **'POST /api/review/cool' ** - "cool" a review
