@@ -9,8 +9,6 @@
   * 'BusinessIndex'
 * '/business/:business_id'
   * 'ReviewIndex'
-* '/business/:business_id/:review_id'
-  * 'ReviewIndex'
 * '/business/review/new'
   * 'ReviewForm'
 * '/business/review/edit'
