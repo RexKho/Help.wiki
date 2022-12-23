@@ -31,9 +31,9 @@
 | updated_at  | datetime  | not null                       |
 * index on [:user_id, :business_id], unique: true
 * author_id references users
-* business_id references businesses
-* belongs_to author
-* belongs_to business
+* `business_id` references the `businesseses` table
+* `author_id` references the `authors` table
+
 
 `funnys`
 | column name | data type | details                        |
@@ -45,7 +45,8 @@
 | updated_at  | datetime  | not null                       |
 * index on [:user_id, :review_id], unique: true
 * belongs_to review
-* belongs_to user
+* `user_id` references the `users` table
+* `review_id` references the `reviews` table
 
 
 `usefulls`
@@ -57,8 +58,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on [:user_id, :review_id], unique: true
-* belongs_to review
-* belongs_to user
+* `user_id` references the `users` table
+* `review_id` references the `reviews` table
 
 `cools`
 | column name | data type | details                        |
@@ -69,8 +70,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on [:user_id, :review_id], unique: true
-* belongs_to review
-* belongs_to user
+* `user_id` references the `users` table
+* `review_id` references the `reviews` table
 
 `businessess`
 | column name | data type | details               |
