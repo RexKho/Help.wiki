@@ -1,3 +1,7 @@
+# Description
+
+This app is a clone of yelp to help demonstrate CRUD features using React/Redux and ruby on rails.
+
 # Feature List
 
 ###  1. Hosting
