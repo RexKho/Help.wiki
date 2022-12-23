@@ -1,4 +1,6 @@
-```{
+```
+javascript
+{
     entities: {
         users: {
             1: {
